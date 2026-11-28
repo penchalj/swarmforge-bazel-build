@@ -1,6 +1,6 @@
 # Runtime image: only the fusion_node binary on a pinned Ubuntu base.
 # No compiler, no build tools. The binary is built and tested by Bazel.
-FROM ubuntu:24.04@sha256:68ee22004a9109b44973313b02ff7b1de250f1de0f5ecb628d73f579aaff33ac
+FROM ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
 
 LABEL org.opencontainers.image.source="https://github.com/penchalj/swarmforge" \
       org.opencontainers.image.description="SwarmForge fusion-node" \
